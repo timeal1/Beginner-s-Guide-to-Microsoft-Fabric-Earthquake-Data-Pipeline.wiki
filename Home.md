@@ -1,0 +1,2 @@
+Welcome to the Beginner-s-Guide-to-Microsoft-Fabric-Earthquake-Data-Pipeline wiki!
+https://puzzling-carpenter-942.notion.site/Beginner-s-Guide-to-Microsoft-Fabric-Earthquake-Data-Pipeline-157c2273d8ba800b9a59fda73bbe5350
